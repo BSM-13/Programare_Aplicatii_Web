@@ -11,10 +11,20 @@ ul li a {
   padding: 14px 16px;
   text-decoration: none;
 }
+li{
+    color: white;
+}
 ul li a:hover {
   background-color: #4f0ae3;
 }
 footer{
     background-color: #1c0063;
     color: #ffffff;
+}
+#gif{
+   position:absolute;
+   width: 250px;
+   height: 150px;
+   left:1210px;
+   top: 120px;
 }
