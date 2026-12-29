@@ -111,3 +111,25 @@ footer {
   height: auto;
   margin: 0 30px 20px 0;
 }
+
+#planete {
+  clear: both;
+  text-align: center;
+}
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #1c0063;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color: #1c0063;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #e6e0f5;
+}

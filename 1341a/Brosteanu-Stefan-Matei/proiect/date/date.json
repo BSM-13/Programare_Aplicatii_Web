@@ -1,0 +1,44 @@
+[
+  {
+    "autor": "Stefan",
+    "titlu": "Finalul e doar in mintea lui Cooper",
+    "teorie": "Cooper moare in Gargantua, iar intalnirea cu Murphy este ultimul lui gand.",
+    "pret": 1.50
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "Ei sunt urmasii Ameliei",
+    "teorie": "Oamenii din viitor care au facut gaura de vierme se trag din colonia de pe planeta lui Edmunds.",
+    "pret": 5
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "Bucla nu are inceput",
+    "teorie": "Cooper ajunge la NASA datorita coordonatelor trimise chiar de el, deci nimeni nu le-a descoperit prima data.",
+    "pret": 3.75
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "Mann nu era las",
+    "teorie": "Singuratatea l-a facut pe Dr. Mann sa isi piarda mintile, iar datele false au fost doar un strigat de ajutor.",
+    "pret": 2.50
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "Donald stia adevarul",
+    "teorie": "Socrul lui Cooper banuia ca NASA inca exista si de aceea nu a incercat sa il opreasca sa plece.",
+    "pret": 1.99
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "TARS a inteles primul",
+    "teorie": "TARS si-a dat seama ce este Tesseractul inaintea lui Cooper, dar l-a lasat sa descopere singur.",
+    "pret": 4.20
+  },
+  {
+    "autor": "Stefan",
+    "titlu": "Cooper nu o mai gaseste pe Amelia",
+    "teorie": "Din cauza dilatarii timpului, Cooper ajunge pe planeta lui Edmunds cand Amelia este deja foarte batrana.",
+    "pret": 7.50
+  }
+]
