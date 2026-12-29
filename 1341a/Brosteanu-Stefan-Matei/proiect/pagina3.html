@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
+    <link id="stil" rel="stylesheet" href="./css/stil1.css">
+    <script src="./js/scripturi.js"></script>
     <title>Teorii</title>
     <link rel="icon" href="./img/logo.png" type="image/png">
 </head>
@@ -16,13 +17,17 @@
             <h1>Interstellar: Calatorie in univers</h1>
         </div>
         <h2>Teorii</h2>
+        <div class="butoane">
+            <button type="button" onclick="schimbaStil()">Schimba stilul</button>
+            <button type="button" onclick="schimbaFundal()">Schimba fundalul</button>
+        </div>
     </div>
     <nav>
         <ul>
-            <li><a href="./index.html"><button>Acasa</button></a></li>
-            <li><a href="./pagina1.html"><button>Povestea</button></a></li>
-            <li><a href="./pagina2.html"><button>Fizica din spate</button></a></li>
-            <li><a href="./pagina3.html"><button>Teorii</button></a></li>
+            <li><a href="./index.html">Acasa</a></li>
+            <li><a href="./pagina1.html">Povestea</a></li>
+            <li><a href="./pagina2.html">Fizica din spate</a></li>
+            <li><a class="activ" href="./pagina3.html">Teorii</a></li>
         </ul>
     </nav>
     <div id="main"></div>
