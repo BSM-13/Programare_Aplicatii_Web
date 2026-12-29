@@ -11,15 +11,15 @@ ul li a {
   padding: 14px 16px;
   text-decoration: none;
 }
-li{
-    color: white;
+li {
+  color: white;
 }
 ul li a:hover {
   background-color: #4f0ae3;
 }
-footer{
-    background-color: #1c0063;
-    color: #ffffff;
+footer {
+  background-color: #1c0063;
+  color: #ffffff;
 }
 .prezentare {
   display: flex;
@@ -65,4 +65,49 @@ footer{
 }
 .poveste li {
   color: inherit;
+}
+
+#timeline {
+  float: right;
+  width: 40%;
+  height: auto;
+  margin: 0 0 20px 30px;
+}
+footer {
+  clear: both;
+}
+#timeline2 {
+  clear: both;
+  display: block;
+  width: 60%;
+  height: auto;
+  margin: 20px auto;
+}
+#dl {
+  display: flex;
+  margin: 10px 10px 10px 10px;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+}
+#dl img {
+  width: 70px;
+  height: 70px;
+  margin: 0 10px 10px 10px;
+}
+
+#gargantua {
+  float: right;
+  width: 40%;
+  height: auto;
+  margin: 0 0 20px 30px;
+}
+#dilatare {
+  clear: both;
+}
+#miller {
+  float: left;
+  width: 40%;
+  height: auto;
+  margin: 0 30px 20px 0;
 }
